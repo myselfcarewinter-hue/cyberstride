@@ -63,3 +63,18 @@ The blind sheet is ready if this is wanted later:
 
 It reports agreement, Cohen's kappa, a confusion matrix and per-class scores, and refuses blank answers.
 Do not change the rules to improve agreement after seeing it.
+
+## Dataset credits
+
+This is a non-commercial research project. `data/cyberstride` and `examples` contain small samples and
+results derived from two public datasets, which remain the work of their authors:
+
+- **CIC-IDS2017**, Canadian Institute for Cybersecurity, University of New Brunswick
+  ([dataset page](https://www.unb.ca/cic/datasets/ids-2017.html)). I. Sharafaldin, A. H. Lashkari and
+  A. A. Ghorbani, "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic
+  Characterization", ICISSP, 2018.
+- **TON_IoT**, UNSW Canberra ([dataset page](https://research.unsw.edu.au/projects/toniot-datasets)).
+  A. Alsaedi, N. Moustafa, Z. Tari, A. Mahmood and A. Anwar, "TON_IoT Telemetry Dataset: A New Generation
+  Dataset of IoT and IIoT for Data-Driven Intrusion Detection Systems", IEEE Access, vol. 8,
+  pp. 165130-165150, 2020. The dataset page lists further papers to cite. Commercial use needs the
+  authors' permission.
