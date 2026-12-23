@@ -1,0 +1,137 @@
+{
+  "input": "toniot_activity_windows.csv",
+  "seed": 42,
+  "per_band": 5,
+  "scanner_rule": "at least 10 distinct scanning destinations",
+  "scanner_hosts": [
+    "192.168.1.30",
+    "192.168.1.31",
+    "192.168.1.32"
+  ],
+  "sample_size": 59,
+  "population": 8704,
+  "by_group": {
+    "reply": 25,
+    "normal": 25,
+    "scanner": 9
+  },
+  "strata": [
+    {
+      "sample_group": "scanner",
+      "size_band": "2-9",
+      "population": 1,
+      "selected": 1,
+      "weight": 1.0,
+      "hosts": 1,
+      "in_scanning_period": 1
+    },
+    {
+      "sample_group": "scanner",
+      "size_band": "10-99",
+      "population": 1,
+      "selected": 1,
+      "weight": 1.0,
+      "hosts": 1,
+      "in_scanning_period": 1
+    },
+    {
+      "sample_group": "scanner",
+      "size_band": "1000+",
+      "population": 7,
+      "selected": 7,
+      "weight": 1.0,
+      "hosts": 3,
+      "in_scanning_period": 7
+    },
+    {
+      "sample_group": "reply",
+      "size_band": "1",
+      "population": 63,
+      "selected": 5,
+      "weight": 12.6,
+      "hosts": 5,
+      "in_scanning_period": 5
+    },
+    {
+      "sample_group": "reply",
+      "size_band": "2-9",
+      "population": 31,
+      "selected": 5,
+      "weight": 6.2,
+      "hosts": 2,
+      "in_scanning_period": 5
+    },
+    {
+      "sample_group": "reply",
+      "size_band": "10-99",
+      "population": 25,
+      "selected": 5,
+      "weight": 5.0,
+      "hosts": 5,
+      "in_scanning_period": 5
+    },
+    {
+      "sample_group": "reply",
+      "size_band": "100-999",
+      "population": 14,
+      "selected": 5,
+      "weight": 2.8,
+      "hosts": 4,
+      "in_scanning_period": 5
+    },
+    {
+      "sample_group": "reply",
+      "size_band": "1000+",
+      "population": 20,
+      "selected": 5,
+      "weight": 4.0,
+      "hosts": 5,
+      "in_scanning_period": 5
+    },
+    {
+      "sample_group": "normal",
+      "size_band": "1",
+      "population": 4236,
+      "selected": 5,
+      "weight": 847.2,
+      "hosts": 5,
+      "in_scanning_period": 0
+    },
+    {
+      "sample_group": "normal",
+      "size_band": "2-9",
+      "population": 3937,
+      "selected": 5,
+      "weight": 787.4,
+      "hosts": 5,
+      "in_scanning_period": 0
+    },
+    {
+      "sample_group": "normal",
+      "size_band": "10-99",
+      "population": 308,
+      "selected": 5,
+      "weight": 61.6,
+      "hosts": 3,
+      "in_scanning_period": 1
+    },
+    {
+      "sample_group": "normal",
+      "size_band": "100-999",
+      "population": 40,
+      "selected": 5,
+      "weight": 8.0,
+      "hosts": 4,
+      "in_scanning_period": 4
+    },
+    {
+      "sample_group": "normal",
+      "size_band": "1000+",
+      "population": 21,
+      "selected": 5,
+      "weight": 4.2,
+      "hosts": 4,
+      "in_scanning_period": 1
+    }
+  ]
+}

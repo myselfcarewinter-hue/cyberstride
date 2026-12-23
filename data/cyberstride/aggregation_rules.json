@@ -1,0 +1,48 @@
+{
+  "status": "SUPERSEDED - not used by any script. See modality_rules.json and complexity_scoring_rules.json.",
+  "version": "1.0",
+
+  "aggregation_method": "weighted_max",
+
+  "formula": {
+    "description": "Each incident-level dimension score combines the maximum subtask score with the average subtask score.",
+    "max_weight": 0.7,
+    "mean_weight": 0.3
+  },
+
+  "dimensions": [
+    "R",
+    "T",
+    "S",
+    "D",
+    "SR"
+  ],
+
+  "calculation": {
+    "continuous_score": "0.7 * max(subtask_scores) + 0.3 * mean(subtask_scores)",
+    "final_score": "round_to_nearest_integer(continuous_score)"
+  },
+
+  "examples": [
+    {
+      "subtask_scores": [0, 0, 2],
+      "continuous_score": 1.6,
+      "final_score": 2
+    },
+    {
+      "subtask_scores": [0, 1, 1],
+      "continuous_score": 1.0,
+      "final_score": 1
+    },
+    {
+      "subtask_scores": [1, 1, 2],
+      "continuous_score": 1.8,
+      "final_score": 2
+    },
+    {
+      "subtask_scores": [0, 0, 0],
+      "continuous_score": 0.0,
+      "final_score": 0
+    }
+  ]
+}

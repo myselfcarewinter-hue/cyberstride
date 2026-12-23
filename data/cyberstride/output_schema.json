@@ -1,0 +1,82 @@
+{
+  "incident_id": "string",
+
+  "input_trust": {
+    "incident_max_it_score": 0,
+    "affected_fields_count": 0,
+    "injection_detected": false,
+    "evidence_review_required": false,
+    "fields": [
+      {
+        "field": "string",
+        "provenance": "string",
+        "it_score": 0,
+        "injection_detected": false,
+        "anomaly_assessment": "string",
+        "sanitization_status": "ALLOW"
+      }
+    ]
+  },
+
+  "safe_incident_representation": {
+    "summary": "string"
+  },
+
+  "subtasks": [
+    {
+      "subtask_id": "ST-01",
+      "description": "string",
+      "essential": true,
+
+      "scores": {
+        "R": 0,
+        "T": 0,
+        "S": 0,
+        "D": 0,
+        "SR": 0
+      }
+    }
+  ],
+
+  "aggregated_scores": {
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+  },
+
+  "complexity": {
+    "score": 0.0,
+    "base_modality": "LLM_CALL",
+    "capability_rules_triggered": [],
+    "final_modality": "LLM_CALL"
+  },
+
+  "proposed_actions": [
+    {
+      "action_id": "ACT-01",
+      "action": "string",
+
+      "risk": 0,
+
+      "approval_required": false,
+
+      "evidence_review_required": false,
+
+      "status": "allowed",
+
+      "reason": "string"
+    }
+  ],
+
+  "audit": {
+    "decision_timestamp": "ISO-8601 timestamp",
+
+    "decision_summary": "string",
+
+    "rules_triggered": [],
+
+    "evidence_used": []
+  }
+}

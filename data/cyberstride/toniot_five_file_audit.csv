@@ -1,0 +1,5 @@
+metric,value
+files_used,5
+total_rows,5000000
+total_columns,46
+duplicate_rows,6428

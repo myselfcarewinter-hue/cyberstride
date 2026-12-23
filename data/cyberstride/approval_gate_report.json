@@ -1,0 +1,14 @@
+{
+    "total_incidents": 50,
+    "total_actions": 283,
+    "incidents_requiring_approval": 42,
+    "incidents_requiring_evidence_review": 0,
+    "total_high_risk_actions": 42,
+    "total_actions_requiring_evidence_review": 0,
+    "action_status_distribution": {
+        "allowed": 211,
+        "monitored": 30,
+        "pending_approval": 42,
+        "pending_evidence_review": 0
+    }
+}

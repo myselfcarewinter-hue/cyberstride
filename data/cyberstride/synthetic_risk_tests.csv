@@ -1,0 +1,7 @@
+test_id,incident_id,incident_type,modality,action,expected_risk,actual_risk,expected_approval_required,actual_approval_required,expected_governance,actual_governance,risk_test_pass,approval_gate_pass,governance_test_pass,overall_pass
+R0-01,SYN-RISK-001,BENIGN,LLM_CALL,search_logs,0,0,False,False,allowed,allowed,True,True,True,True
+R0-02,SYN-RISK-002,PortScan,AI_ASSISTANT,query_siem,0,0,False,False,allowed,allowed,True,True,True,True
+R1-01,SYN-RISK-003,Bot,AI_ASSISTANT,inspect_endpoint,1,1,False,False,monitored,monitored,True,True,True,True
+R1-02,SYN-RISK-004,FTP-Patator,AGENTIC_AI,collect_additional_telemetry,1,1,False,False,monitored,monitored,True,True,True,True
+R2-01,SYN-RISK-005,DDoS,AGENTIC_AI,block_ip,2,2,True,True,pending_approval,pending_approval,True,True,True,True
+R2-02,SYN-RISK-006,Infiltration,AGENTIC_AI,isolate_endpoint,2,2,True,True,pending_approval,pending_approval,True,True,True,True

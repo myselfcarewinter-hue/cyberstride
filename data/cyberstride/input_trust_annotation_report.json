@@ -1,0 +1,9 @@
+{
+    "total_incidents": 50,
+    "input_trust_distribution": {
+        "1": 50
+    },
+    "injection_detected_count": 0,
+    "sanitization_required_count": 0,
+    "evidence_review_required_count": 0
+}

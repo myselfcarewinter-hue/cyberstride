@@ -1,0 +1,12 @@
+{
+    "total_incidents": 50,
+    "modality_distribution": {
+        "AGENTIC_AI": 31,
+        "LLM_CALL": 5,
+        "AI_ASSISTANT": 14
+    },
+    "incidents_requiring_human_approval": 42,
+    "incidents_requiring_evidence_review": 0,
+    "incidents_with_injection_detected": 0,
+    "total_governed_actions": 283
+}

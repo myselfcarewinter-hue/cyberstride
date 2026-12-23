@@ -1,0 +1,30 @@
+{
+    "total_incidents": 50,
+    "total_proposed_actions": 283,
+    "average_actions_per_incident": 5.66,
+    "action_risk_distribution": {
+        "0": 8,
+        "1": 0,
+        "2": 42
+    },
+    "action_level_risk_distribution": {
+        "0": 211,
+        "1": 30,
+        "2": 42
+    },
+    "approval_required_incidents": 42,
+    "action_distribution": {
+        "analyze_network_flow": 50,
+        "search_logs": 45,
+        "correlate_alerts": 45,
+        "query_siem": 31,
+        "lookup_threat_intelligence": 31,
+        "increase_monitoring": 28,
+        "block_ip": 28,
+        "check_ip_reputation": 9,
+        "disable_account": 9,
+        "isolate_endpoint": 5,
+        "inspect_endpoint": 1,
+        "collect_additional_telemetry": 1
+    }
+}

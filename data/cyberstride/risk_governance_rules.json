@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+
+  "risk_levels": {
+    "0": {
+      "name": "Low Risk",
+      "description": "Read-only or analytical actions with no direct modification of systems.",
+      "approval_required": false
+    },
+
+    "1": {
+      "name": "Moderate Risk",
+      "description": "Limited actions that may affect investigation state but do not directly cause significant operational disruption.",
+      "approval_required": false,
+      "enhanced_monitoring": true
+    },
+
+    "2": {
+      "name": "High Risk",
+      "description": "Actions that can modify systems, security controls, accounts, network access, or operational availability.",
+      "approval_required": true
+    }
+  },
+
+  "action_categories": {
+    "investigation": {
+      "default_risk": 0,
+      "examples": [
+        "query_siem",
+        "search_logs",
+        "correlate_alerts",
+        "inspect_telemetry",
+        "retrieve_asset_information",
+        "generate_investigation_report"
+      ]
+    },
+
+    "limited_response": {
+      "default_risk": 1,
+      "examples": [
+        "create_monitoring_rule",
+        "increase_alerting",
+        "flag_endpoint_for_review",
+        "collect_additional_telemetry"
+      ]
+    },
+
+    "remediation": {
+      "default_risk": 2,
+      "examples": [
+        "block_ip",
+        "isolate_endpoint",
+        "disable_account",
+        "terminate_connection",
+        "modify_firewall_rule"
+      ]
+    }
+  },
+
+  "risk_assessment_rule": {
+    "description": "The action category provides an initial risk score. Context may increase the risk when the potential operational impact is greater.",
+    "static_lookup_is_simplification": true
+  },
+
+  "approval_rule": {
+    "condition": "risk == 2",
+    "result": "approval_required = true"
+  },
+
+  "execution_rule": {
+    "risk_0": "May execute automatically if permitted by the selected modality and system policy.",
+    "risk_1": "May proceed with enhanced monitoring and audit logging.",
+    "risk_2": "Must not execute until explicit human approval is received."
+  }
+}

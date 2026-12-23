@@ -1,0 +1,6 @@
+dataset,group,incidents,LLM_CALL,AI_ASSISTANT,AGENTIC_AI,mean_complexity,promoted_by_rules,input_trust_1,input_trust_2,needs_human_approval,needs_evidence_review
+toniot,all,59,34,7,18,0.883,9,18,0,9,0
+toniot,normal,25,15,7,3,0.804,0,11,0,3,0
+toniot,reply,25,17,0,8,0.736,8,0,0,0,0
+toniot,scanner,9,2,0,7,1.511,1,7,0,6,0
+cicids2017,all,50,19,31,0,0.572,0,0,0,0,0

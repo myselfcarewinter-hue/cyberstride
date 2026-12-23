@@ -1,0 +1,70 @@
+{
+  "incident_id": "",
+  "source_data": {
+    "dataset": "CIC-IDS2017",
+    "source_file": "",
+    "source_label": "",
+    "sample_ids": []
+  },
+
+  "incident_summary": "",
+
+  "evidence": [],
+
+  "input_trust": [
+    {
+      "field": "",
+      "value_source": "",
+      "it_score": 0,
+      "injection_detected": false,
+      "sanitization_status": ""
+    }
+  ],
+
+  "task": {
+    "primary_task": "",
+    "subtasks": []
+  },
+
+  "subtask_scores": [
+    {
+      "subtask_id": "",
+      "R": 0,
+      "T": 0,
+      "S": 0,
+      "D": 0,
+      "SR": 0
+    }
+  ],
+
+  "aggregated_scores": {
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0,
+    "complexity_score": 0
+  },
+
+  "expert_modality": "",
+
+  "system_recommendation": {
+    "modality": "",
+    "reason": "",
+    "confidence": 0
+  },
+
+  "proposed_actions": [
+    {
+      "action": "",
+      "risk": 0,
+      "approval_required": false,
+      "evidence_review_required": false
+    }
+  ],
+
+  "audit": {
+    "gate_triggered": [],
+    "decision_reason": ""
+  }
+}

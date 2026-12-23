@@ -1,0 +1,61 @@
+{
+  "gap_seconds": 60,
+  "window_key": [
+    "src_ip",
+    "type"
+  ],
+  "random_seed": null,
+  "preprocessing": [
+    {
+      "file": "Network_dataset_1.csv",
+      "rows_read": 1000000,
+      "invalid_durations": 0,
+      "unusable_rows_removed": 0,
+      "exact_duplicates_removed": 6425,
+      "rows_used": 993575
+    },
+    {
+      "file": "Network_dataset_2.csv",
+      "rows_read": 1000000,
+      "invalid_durations": 0,
+      "unusable_rows_removed": 0,
+      "exact_duplicates_removed": 1,
+      "rows_used": 999999
+    },
+    {
+      "file": "Network_dataset_3.csv",
+      "rows_read": 1000000,
+      "invalid_durations": 0,
+      "unusable_rows_removed": 0,
+      "exact_duplicates_removed": 0,
+      "rows_used": 1000000
+    },
+    {
+      "file": "Network_dataset_4.csv",
+      "rows_read": 1000000,
+      "invalid_durations": 0,
+      "unusable_rows_removed": 0,
+      "exact_duplicates_removed": 2,
+      "rows_used": 999998
+    },
+    {
+      "file": "Network_dataset_5.csv",
+      "rows_read": 1000000,
+      "invalid_durations": 0,
+      "unusable_rows_removed": 0,
+      "exact_duplicates_removed": 0,
+      "rows_used": 1000000
+    }
+  ],
+  "rows_used": 4993572,
+  "total_windows": 8704,
+  "windows_by_type": {
+    "normal": 8542,
+    "scanning": 162
+  },
+  "events_by_type": {
+    "normal": 220704,
+    "scanning": 4772868
+  },
+  "windows_crossing_files": 43
+}

@@ -1,0 +1,17 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets: too large for GitHub. The README says where they go.
+/TON_IoT/
+/mlcve/
+/data/processed/
+/data/preprocessed/
+
+# Older copies and results from your own logs
+archive/
+/data/cyberstride/zeek/
+
+# Would reveal the answers of the blind annotation
+/annotation/key_do_not_share.csv

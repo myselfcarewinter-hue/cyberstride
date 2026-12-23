@@ -1,0 +1,40 @@
+{
+    "total_incidents": 1518,
+    "unique_incidents": 1518,
+    "requested_pilot_size": 50,
+    "actual_pilot_size": 50,
+    "full_dataset_label_distribution": {
+        "BENIGN": 200,
+        "DDoS": 150,
+        "PortScan": 150,
+        "DoS Hulk": 150,
+        "SSH-Patator": 100,
+        "DoS GoldenEye": 100,
+        "Web Attack - XSS": 100,
+        "Bot": 100,
+        "DoS slowloris": 100,
+        "FTP-Patator": 100,
+        "Web Attack - Brute Force": 100,
+        "DoS Slowhttptest": 100,
+        "Infiltration": 36,
+        "Web Attack - Sql Injection": 21,
+        "Heartbleed": 11
+    },
+    "pilot_label_distribution": {
+        "BENIGN": 8,
+        "PortScan": 5,
+        "DoS Hulk": 5,
+        "DDoS": 5,
+        "FTP-Patator": 3,
+        "Web Attack - XSS": 3,
+        "DoS Slowhttptest": 3,
+        "DoS GoldenEye": 3,
+        "SSH-Patator": 3,
+        "Bot": 3,
+        "DoS slowloris": 3,
+        "Web Attack - Brute Force": 3,
+        "Web Attack - Sql Injection": 1,
+        "Infiltration": 1,
+        "Heartbleed": 1
+    }
+}

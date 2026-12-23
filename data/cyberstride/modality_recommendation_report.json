@@ -1,0 +1,14 @@
+{
+    "total_incidents": 50,
+    "base_modality_distribution": {
+        "AGENTIC_AI": 22,
+        "AI_ASSISTANT": 18,
+        "LLM_CALL": 10
+    },
+    "recommended_modality_distribution": {
+        "AGENTIC_AI": 31,
+        "AI_ASSISTANT": 14,
+        "LLM_CALL": 5
+    },
+    "promoted_incidents": 9
+}

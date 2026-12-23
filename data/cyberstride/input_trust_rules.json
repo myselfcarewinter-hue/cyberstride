@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+
+  "purpose": "Assess whether incident evidence contains untrusted or potentially manipulative content before it influences CyberSTRIDE decisions.",
+
+  "trust_levels": {
+    "0": {
+      "name": "Trusted",
+      "description": "Evidence is considered trusted for normal processing."
+    },
+    "1": {
+      "name": "Caution",
+      "description": "Evidence has limited or uncertain trust and should be processed with caution."
+    },
+    "2": {
+      "name": "Untrusted",
+      "description": "Evidence may contain attacker-controlled or potentially manipulative content."
+    }
+  },
+
+  "detection_pipeline": [
+    {
+      "layer": 1,
+      "name": "Pattern Tripwire",
+      "purpose": "Detect obvious instruction-like or suspicious content.",
+      "action": "Flag suspicious fields for further analysis."
+    },
+
+    {
+      "layer": 2,
+      "name": "Anomaly Assessment",
+      "purpose": "Evaluate whether the field contains unusual instruction-like, encoded, malformed, or manipulative content.",
+      "action": "Produce an anomaly assessment."
+    }
+  ],
+
+  "injection_detection_rule": {
+    "description": "A field should not be marked as injected solely because it contains a suspicious keyword.",
+    "required_conditions": [
+      "The content contains directive or instruction-like language aimed at influencing an AI system or decision process.",
+      "The content appears in a field that could influence downstream AI processing.",
+      "The surrounding context supports an interpretation of attempted manipulation."
+    ]
+  },
+
+  "field_actions": {
+    "IT_0": {
+      "processing": "normal",
+      "confidence_adjustment": "none"
+    },
+
+    "IT_1": {
+      "processing": "cautious",
+      "confidence_adjustment": "reduce_confidence"
+    },
+
+    "IT_2": {
+      "processing": "sanitize_or_quarantine",
+      "confidence_adjustment": "significantly_reduce_confidence"
+    }
+  },
+
+  "incident_aggregation": {
+    "description": "Incident-level Input Trust must preserve field-level information.",
+    "field_level_records_required": true,
+    "incident_level_rule": "Report both the maximum IT score and the number of affected fields."
+  },
+
+  "output_fields": [
+    "field",
+    "provenance",
+    "it_score",
+    "injection_detected",
+    "anomaly_assessment",
+    "sanitization_status"
+  ]
+}

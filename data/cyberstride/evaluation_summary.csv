@@ -1,0 +1,5 @@
+metric_type,metric,value,percentage
+modality_distribution,AGENTIC_AI,31,62.0
+modality_distribution,AI_ASSISTANT,14,28.0
+modality_distribution,LLM_CALL,5,10.0
+boundary_analysis,boundary_cases,32,64.0

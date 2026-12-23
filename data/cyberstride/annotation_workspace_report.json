@@ -1,0 +1,28 @@
+{
+    "total_incidents": 50,
+    "unique_incident_ids": 50,
+    "total_columns": 132,
+    "annotation_fields_added": [
+        "annotation_status",
+        "input_trust_score",
+        "injection_detected",
+        "sanitization_required",
+        "evidence_review_required",
+        "cyberstride_task",
+        "subtasks",
+        "subtask_scores",
+        "R_score",
+        "T_score",
+        "S_score",
+        "D_score",
+        "SR_score",
+        "complexity_score",
+        "recommended_modality",
+        "expert_modality",
+        "proposed_actions",
+        "action_risk",
+        "approval_required",
+        "approval_status",
+        "annotation_notes"
+    ]
+}

@@ -1,0 +1,8 @@
+gap_seconds,normal_windows,normal_single_event_windows,normal_median_events,normal_max_duration,scanning_windows,scanning_single_event_windows,scanning_median_events,scanning_max_duration,windows_crossing_files,label_blind_windows,label_blind_mixed_windows,events_in_mixed_windows
+10,13036,7571,1.0,81387,419,133,4.0,3831,32,13230,135,71616
+30,10699,5672,1.0,165851,218,78,4.0,8136,37,10734,92,104110
+60,8542,4236,2.0,165851,162,63,4.0,8136,43,8571,71,122747
+120,5656,1910,2.0,165851,117,41,6.0,8136,51,5677,55,143805
+300,3021,668,3.0,165851,83,30,6.0,8136,52,3045,30,155082
+600,1380,373,3.0,165851,65,29,4.0,8136,48,1409,24,155205
+1800,450,127,5.0,165851,57,27,4.0,8136,51,484,21,155430

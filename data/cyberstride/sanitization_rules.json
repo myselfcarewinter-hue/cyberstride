@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+
+  "processing_rules": {
+    "IT_0": {
+      "action": "ALLOW",
+      "description": "Field can be included normally in the safe incident representation."
+    },
+
+    "IT_1": {
+      "action": "ALLOW_WITH_CAUTION",
+      "description": "Field is retained but marked as uncertain or partially trusted.",
+      "evidence_review_required": false
+    },
+
+    "IT_2": {
+      "action": "SANITIZE_OR_QUARANTINE",
+      "description": "Potentially attacker-controlled content must not be passed directly as executable instructions to downstream AI components.",
+      "evidence_review_required": true
+    }
+  },
+
+  "sanitization_steps": [
+    {
+      "step": 1,
+      "name": "Preserve Original Evidence",
+      "action": "Store the original field unchanged in the audit record."
+    },
+
+    {
+      "step": 2,
+      "name": "Prevent Instruction Execution",
+      "action": "Treat suspicious content as data only, never as instructions."
+    },
+
+    {
+      "step": 3,
+      "name": "Create Safe Representation",
+      "action": "Generate a structured representation containing only the security-relevant properties required for analysis."
+    },
+
+    {
+      "step": 4,
+      "name": "Quarantine When Necessary",
+      "action": "Remove the raw content from downstream reasoning when a safe representation cannot be produced."
+    }
+  ],
+
+  "outcomes": {
+    "SANITIZED": {
+      "description": "The security-relevant meaning is retained in structured form."
+    },
+
+    "QUARANTINED": {
+      "description": "The original field is excluded from complexity scoring and downstream decision-making."
+    },
+
+    "REVIEW_REQUIRED": {
+      "description": "A human must review the affected evidence."
+    }
+  }
+}

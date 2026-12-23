@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+
+  "scales": {
+    "0": "Low or absent",
+    "1": "Moderate",
+    "2": "High"
+  },
+
+  "dimensions": {
+
+    "R": {
+      "name": "Reasoning Complexity",
+      "description": "The amount of reasoning required to complete the task.",
+      "scores": {
+        "0": {
+          "criteria": "Direct interpretation, explanation, or summarization from available evidence.",
+          "examples": [
+            "Summarize an alert.",
+            "Explain the meaning of a CVE.",
+            "Identify obvious suspicious behavior."
+          ]
+        },
+        "1": {
+          "criteria": "Requires multiple reasoning steps or comparison between pieces of evidence.",
+          "examples": [
+            "Compare related alerts.",
+            "Determine the most likely explanation from several possibilities."
+          ]
+        },
+        "2": {
+          "criteria": "Requires complex investigation, competing hypotheses, or iterative reasoning.",
+          "examples": [
+            "Investigate possible causes across multiple evidence sources.",
+            "Continuously revise hypotheses as new evidence appears."
+          ]
+        }
+      }
+    },
+
+    "T": {
+      "name": "Tool Requirement",
+      "description": "The degree to which external tools or systems are required.",
+      "scores": {
+        "0": {
+          "criteria": "No external tools are required."
+        },
+        "1": {
+          "criteria": "Limited or bounded tool use is required."
+        },
+        "2": {
+          "criteria": "Multiple tools or repeated tool interactions are required."
+        }
+      }
+    },
+
+    "S": {
+      "name": "State Requirement",
+      "description": "The amount of information or investigation state that must persist across the task.",
+      "scores": {
+        "0": {
+          "criteria": "No significant persistent state is required."
+        },
+        "1": {
+          "criteria": "Some context or intermediate findings must be retained."
+        },
+        "2": {
+          "criteria": "Complex investigation state must be maintained across multiple steps."
+        }
+      }
+    },
+
+    "D": {
+      "name": "Task Dynamism",
+      "description": "The extent to which the task changes based on new information.",
+      "scores": {
+        "0": {
+          "criteria": "Task is fixed and predictable."
+        },
+        "1": {
+          "criteria": "Some decisions depend on investigation results."
+        },
+        "2": {
+          "criteria": "The investigation path changes substantially as new evidence appears."
+        }
+      }
+    },
+
+    "SR": {
+      "name": "Self-Reflection Requirement",
+      "description": "The need to validate, reassess, or revise earlier decisions.",
+      "scores": {
+        "0": {
+          "criteria": "No explicit validation or reassessment is required."
+        },
+        "1": {
+          "criteria": "A limited review or validation step is required."
+        },
+        "2": {
+          "criteria": "Repeated validation, hypothesis revision, or replanning is required."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "BENIGN": {
+    "incident_type": "Normal Network Activity",
+    "scenario_type": "verification",
+    "default_task": "Review the observed network activity and determine whether further investigation is necessary."
+  },
+
+  "PortScan": {
+    "incident_type": "Reconnaissance Activity",
+    "scenario_type": "investigation",
+    "default_task": "Investigate whether the observed connection attempts indicate network reconnaissance or port scanning."
+  },
+
+  "DDoS": {
+    "incident_type": "Distributed Denial of Service",
+    "scenario_type": "investigation_and_response",
+    "default_task": "Analyze the traffic pattern, determine whether a denial-of-service attack is occurring, and recommend appropriate response actions."
+  },
+
+  "DoS Hulk": {
+    "incident_type": "HTTP Denial of Service",
+    "scenario_type": "investigation_and_response",
+    "default_task": "Investigate abnormal HTTP traffic and determine whether it represents a denial-of-service attack."
+  },
+
+  "DoS GoldenEye": {
+    "incident_type": "HTTP Denial of Service",
+    "scenario_type": "investigation_and_response",
+    "default_task": "Analyze the observed web traffic and assess whether coordinated denial-of-service activity is occurring."
+  },
+
+  "DoS slowloris": {
+    "incident_type": "Slow HTTP Denial of Service",
+    "scenario_type": "investigation",
+    "default_task": "Investigate long-lived HTTP connections and determine whether they indicate a Slowloris-style denial-of-service attack."
+  },
+
+  "DoS Slowhttptest": {
+    "incident_type": "Slow HTTP Attack",
+    "scenario_type": "investigation",
+    "default_task": "Analyze abnormal HTTP connection behavior and determine whether it indicates a slow HTTP denial-of-service attack."
+  },
+
+  "FTP-Patator": {
+    "incident_type": "FTP Brute Force Attempt",
+    "scenario_type": "authentication_investigation",
+    "default_task": "Investigate repeated authentication activity and determine whether a brute-force attack is occurring."
+  },
+
+  "SSH-Patator": {
+    "incident_type": "SSH Brute Force Attempt",
+    "scenario_type": "authentication_investigation",
+    "default_task": "Investigate repeated SSH authentication activity and determine whether it indicates a brute-force attempt."
+  },
+
+  "Bot": {
+    "incident_type": "Potential Bot Activity",
+    "scenario_type": "investigation",
+    "default_task": "Investigate the suspicious network behavior and determine whether the endpoint may be participating in automated or bot-related activity."
+  },
+
+  "Web Attack - Brute Force": {
+    "incident_type": "Web Application Brute Force",
+    "scenario_type": "investigation",
+    "default_task": "Investigate repeated web application authentication activity and determine whether an attack is occurring."
+  },
+
+  "Web Attack - XSS": {
+    "incident_type": "Potential Web Application Attack",
+    "scenario_type": "investigation",
+    "default_task": "Investigate suspicious web application activity and determine whether further analysis is required."
+  },
+
+  "Web Attack - Sql Injection": {
+    "incident_type": "Potential SQL Injection",
+    "scenario_type": "investigation_and_escalation",
+    "default_task": "Investigate suspicious web activity for evidence of a potential SQL injection attempt and determine whether escalation is required."
+  },
+
+  "Heartbleed": {
+    "incident_type": "Critical Vulnerability Exploitation",
+    "scenario_type": "investigation_and_escalation",
+    "default_task": "Investigate evidence associated with a potential critical vulnerability exploitation and determine the appropriate escalation path."
+  },
+
+  "Infiltration": {
+    "incident_type": "Potential Network Infiltration",
+    "scenario_type": "complex_investigation",
+    "default_task": "Investigate the observed network behavior for signs of unauthorized infiltration and determine the required response."
+  }
+}

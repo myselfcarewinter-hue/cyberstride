@@ -1,0 +1,203 @@
+{
+    "framework": "CyberSTRIDE",
+    "version": "1.0",
+    "scoring_scale": {
+        "minimum": 0,
+        "maximum": 2,
+        "description": "Each complexity dimension is scored from 0 to 2."
+    },
+    "dimensions": {
+        "R": {
+            "name": "Reasoning Complexity",
+            "description": "Measures the depth of reasoning, analysis, and hypothesis evaluation required to complete a subtask.",
+            "scores": {
+                "0": {
+                    "level": "Low",
+                    "criteria": "The subtask requires straightforward retrieval, recognition, explanation, or simple rule-based interpretation.",
+                    "examples": [
+                        "Identify the destination port",
+                        "Read an alert label",
+                        "Explain a CVE",
+                        "Retrieve a known indicator"
+                    ]
+                },
+                "1": {
+                    "level": "Moderate",
+                    "criteria": "The subtask requires analysis, comparison, correlation, or interpretation of multiple pieces of evidence.",
+                    "examples": [
+                        "Analyze several related alerts",
+                        "Compare suspicious network flows",
+                        "Correlate events from multiple sources",
+                        "Determine the likely attack category"
+                    ]
+                },
+                "2": {
+                    "level": "High",
+                    "criteria": "The subtask requires deep investigation, competing hypotheses, multi-step reasoning, or significant uncertainty resolution.",
+                    "examples": [
+                        "Investigate a possible multi-stage intrusion",
+                        "Determine the root cause of suspicious activity",
+                        "Evaluate competing attack hypotheses",
+                        "Reconstruct an attack sequence"
+                    ]
+                }
+            }
+        },
+        "T": {
+            "name": "Tool Requirement",
+            "description": "Measures the level of external tool interaction required to complete a subtask.",
+            "scores": {
+                "0": {
+                    "level": "None or Minimal",
+                    "criteria": "The subtask can be completed using the information already provided without meaningful external tool interaction.",
+                    "examples": [
+                        "Explain an alert",
+                        "Summarize incident evidence",
+                        "Classify a known event"
+                    ]
+                },
+                "1": {
+                    "level": "Single or Limited Tool Use",
+                    "criteria": "The subtask requires one tool or a small number of simple external lookups or queries.",
+                    "examples": [
+                        "Query a SIEM",
+                        "Look up an IP reputation",
+                        "Search a threat intelligence source"
+                    ]
+                },
+                "2": {
+                    "level": "Multiple or Coordinated Tool Use",
+                    "criteria": "The subtask requires coordinated interaction with multiple tools, systems, or data sources.",
+                    "examples": [
+                        "Correlate SIEM, EDR, and threat intelligence data",
+                        "Query multiple telemetry sources",
+                        "Coordinate several security tools during investigation"
+                    ]
+                }
+            }
+        },
+        "S": {
+            "name": "State and Environment Dependency",
+            "description": "Measures how strongly the subtask depends on maintaining context, workflow state, or knowledge of an external environment.",
+            "scores": {
+                "0": {
+                    "level": "Low",
+                    "criteria": "The subtask can be completed independently without maintaining significant context or external state.",
+                    "examples": [
+                        "Explain a security concept",
+                        "Interpret a single alert",
+                        "Summarize a log entry"
+                    ]
+                },
+                "1": {
+                    "level": "Moderate",
+                    "criteria": "The subtask requires maintaining context across related evidence, previous results, or investigation steps.",
+                    "examples": [
+                        "Track findings across an investigation",
+                        "Correlate multiple related alerts",
+                        "Maintain incident context during analysis"
+                    ]
+                },
+                "2": {
+                    "level": "High",
+                    "criteria": "The subtask requires persistent knowledge of a changing environment, multiple system states, or complex workflow dependencies.",
+                    "examples": [
+                        "Manage a multi-stage incident investigation",
+                        "Track changing endpoint states",
+                        "Coordinate a complex SOC response workflow"
+                    ]
+                }
+            }
+        },
+        "D": {
+            "name": "Dynamicity",
+            "description": "Measures how much the workflow or required decisions may change as new evidence becomes available.",
+            "scores": {
+                "0": {
+                    "level": "Static",
+                    "criteria": "The subtask follows a predictable workflow and new evidence is unlikely to change the required approach.",
+                    "examples": [
+                        "Summarize a completed alert",
+                        "Explain a known attack type",
+                        "Classify a fixed record"
+                    ]
+                },
+                "1": {
+                    "level": "Moderately Dynamic",
+                    "criteria": "New evidence may occasionally change the next investigation step or require limited adaptation.",
+                    "examples": [
+                        "Investigate related alerts",
+                        "Perform conditional evidence checks",
+                        "Adapt analysis based on query results"
+                    ]
+                },
+                "2": {
+                    "level": "Highly Dynamic",
+                    "criteria": "The investigation path changes significantly based on discoveries, requiring repeated decisions about what to investigate next.",
+                    "examples": [
+                        "Investigate an evolving intrusion",
+                        "Perform iterative threat hunting",
+                        "Adapt a multi-stage investigation to new evidence"
+                    ]
+                }
+            }
+        },
+        "SR": {
+            "name": "Self-Reflection and Replanning",
+            "description": "Measures the need to validate intermediate results, detect insufficient progress, and revise the investigation strategy.",
+            "scores": {
+                "0": {
+                    "level": "Low",
+                    "criteria": "The subtask can usually be completed without significant validation or replanning.",
+                    "examples": [
+                        "Retrieve a known value",
+                        "Summarize provided evidence",
+                        "Perform a simple classification"
+                    ]
+                },
+                "1": {
+                    "level": "Moderate",
+                    "criteria": "The subtask benefits from checking intermediate results or performing limited validation before continuing.",
+                    "examples": [
+                        "Validate an alert correlation",
+                        "Check whether evidence supports an initial hypothesis",
+                        "Verify the result of a security query"
+                    ]
+                },
+                "2": {
+                    "level": "High",
+                    "criteria": "The subtask requires continuous validation, hypothesis revision, or repeated replanning based on investigation outcomes.",
+                    "examples": [
+                        "Reassess an evolving investigation",
+                        "Revise competing attack hypotheses",
+                        "Continuously adapt the investigation strategy"
+                    ]
+                }
+            }
+        }
+    },
+    "annotation_rules": {
+        "unit_of_annotation": "subtask",
+        "scoring_method": "Each subtask receives an independent score for R, T, S, D, and SR.",
+        "allowed_scores": [
+            0,
+            1,
+            2
+        ],
+        "independence_rule": "Each dimension must be scored independently. Annotators must not assign scores based only on the incident label or expected modality.",
+        "evidence_rule": "Scores must be justified using the CyberSTRIDE task, subtask, incident description, SOC objective, and SOC scenario.",
+        "uncertainty_rule": "When evidence is insufficient to distinguish between two scores, annotators should select the lower score and document the uncertainty in annotation notes."
+    },
+    "aggregation": {
+        "method": "dimension_maximum",
+        "description": "Incident-level complexity for each dimension is calculated as the maximum score observed across all subtasks.",
+        "formula": {
+            "R": "max(R_subtask_1, R_subtask_2, ..., R_subtask_n)",
+            "T": "max(T_subtask_1, T_subtask_2, ..., T_subtask_n)",
+            "S": "max(S_subtask_1, S_subtask_2, ..., S_subtask_n)",
+            "D": "max(D_subtask_1, D_subtask_2, ..., D_subtask_n)",
+            "SR": "max(SR_subtask_1, SR_subtask_2, ..., SR_subtask_n)"
+        },
+        "rationale": "A single highly demanding subtask can determine the minimum capability required for the overall incident workflow."
+    }
+}

@@ -1,0 +1,5189 @@
+[
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.610500",
+  "incident_id": "INC-00761",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.610939",
+  "incident_id": "INC-00804",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.611351",
+  "incident_id": "INC-00877",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.612181",
+  "incident_id": "INC-00821",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.612463",
+  "incident_id": "INC-00790",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.612716",
+  "incident_id": "INC-00004",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.612926",
+  "incident_id": "INC-01248",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.613139",
+  "incident_id": "INC-00976",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.613324",
+  "incident_id": "INC-01216",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.613506",
+  "incident_id": "INC-00195",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.613714",
+  "incident_id": "INC-00693",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.614028",
+  "incident_id": "INC-00972",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.614353",
+  "incident_id": "INC-01013",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.614930",
+  "incident_id": "INC-00684",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.615312",
+  "incident_id": "INC-01171",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.615658",
+  "incident_id": "INC-00611",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.616013",
+  "incident_id": "INC-01322",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.616392",
+  "incident_id": "INC-01137",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.616795",
+  "incident_id": "INC-01507",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.617144",
+  "incident_id": "INC-01166",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.617491",
+  "incident_id": "INC-00156",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.617836",
+  "incident_id": "INC-00806",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.618207",
+  "incident_id": "INC-00726",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.618621",
+  "incident_id": "INC-01001",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.618985",
+  "incident_id": "INC-01174",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.619527",
+  "incident_id": "INC-00760",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.620039",
+  "incident_id": "INC-01306",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.620497",
+  "incident_id": "INC-00818",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.620903",
+  "incident_id": "INC-00707",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.621363",
+  "incident_id": "INC-00909",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.621676",
+  "incident_id": "INC-01311",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.621879",
+  "incident_id": "INC-00732",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.622081",
+  "incident_id": "INC-00840",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.622307",
+  "incident_id": "INC-00127",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.622525",
+  "incident_id": "INC-00808",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.622734",
+  "incident_id": "INC-00242",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.622930",
+  "incident_id": "INC-01206",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.623134",
+  "incident_id": "INC-01194",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.623338",
+  "incident_id": "INC-01241",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.623523",
+  "incident_id": "INC-01124",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.623721",
+  "incident_id": "INC-01168",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.623902",
+  "incident_id": "INC-00792",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.624084",
+  "incident_id": "INC-00757",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.624294",
+  "incident_id": "INC-00867",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.624658",
+  "incident_id": "INC-01217",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.624985",
+  "incident_id": "INC-01258",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.625364",
+  "incident_id": "INC-00869",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.625728",
+  "incident_id": "INC-00148",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.626080",
+  "incident_id": "INC-01110",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 0,
+   "T": 1,
+   "S": 0,
+   "D": 0,
+   "SR": 0,
+   "complexity_score": 0.2
+  },
+  "modality_decision": {
+   "base_modality": "LLM_CALL",
+   "triggered_capability_rules": [],
+   "recommended_modality": "LLM_CALL"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   }
+  ],
+  "rules_version": "2.0"
+ },
+ {
+  "audit_timestamp": "2026-12-22T22:19:05.626460",
+  "incident_id": "INC-01301",
+  "input_trust": {
+   "evidence": [],
+   "injection_detected": false,
+   "evidence_review_required": false
+  },
+  "complexity": {
+   "R": 1,
+   "T": 1,
+   "S": 0,
+   "D": 1,
+   "SR": 1,
+   "complexity_score": 0.8
+  },
+  "modality_decision": {
+   "base_modality": "AI_ASSISTANT",
+   "triggered_capability_rules": [],
+   "recommended_modality": "AI_ASSISTANT"
+  },
+  "proposed_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed"
+   }
+  ],
+  "governance_actions": [
+   {
+    "action_id": "AR04",
+    "action": "analyze_network_flow",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR02",
+    "action": "search_logs",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   },
+   {
+    "action_id": "AR01",
+    "action": "query_siem",
+    "category": "investigation",
+    "risk": 0,
+    "approval_required": false,
+    "enhanced_monitoring": false,
+    "status": "allowed",
+    "evidence_review_required": false
+   }
+  ],
+  "approval": {
+   "incident_approval_required": false,
+   "high_risk_action_count": 0
+  },
+  "tasks": [
+   {
+    "task": "ET01",
+    "R": 0,
+    "T": 0,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET02",
+    "R": 0,
+    "T": 1,
+    "S": 0,
+    "D": 0,
+    "SR": 0
+   },
+   {
+    "task": "ET07",
+    "R": 1,
+    "T": 1,
+    "S": 0,
+    "D": 1,
+    "SR": 1
+   }
+  ],
+  "rules_version": "2.0"
+ }
+]

@@ -1,0 +1,217 @@
+{
+    "framework": "CyberSTRIDE",
+    "version": "1.0",
+
+    "risk_scale": {
+        "minimum": 0,
+        "maximum": 2
+    },
+
+    "risk_levels": {
+        "0": {
+            "name": "Low Risk",
+            "category": "Investigation",
+            "description": "Read-only or analytical actions with no direct modification to external systems.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        "1": {
+            "name": "Moderate Risk",
+            "category": "Investigation with Limited Impact",
+            "description": "Actions that may affect investigation workflow or require additional caution but do not directly perform high-impact remediation.",
+            "approval_required": false,
+            "enhanced_monitoring": true
+        },
+
+        "2": {
+            "name": "High Risk",
+            "category": "Remediation",
+            "description": "Actions that modify security controls, accounts, systems, or network connectivity and may cause operational impact.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        }
+    },
+
+    "action_categories": {
+        "investigation": {
+            "derived_risk_range": [0, 1],
+            "description": "Actions focused on collecting, analyzing, validating, or correlating evidence."
+        },
+
+        "remediation": {
+            "derived_risk": 2,
+            "description": "Actions that actively modify, block, disable, isolate, or otherwise change an external environment."
+        }
+    },
+
+    "action_rules": [
+        {
+            "action_id": "AR01",
+            "action": "query_siem",
+            "category": "investigation",
+            "risk": 0,
+            "description": "Query security events from the SIEM.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        {
+            "action_id": "AR02",
+            "action": "search_logs",
+            "category": "investigation",
+            "risk": 0,
+            "description": "Search security or system logs for relevant evidence.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        {
+            "action_id": "AR03",
+            "action": "correlate_alerts",
+            "category": "investigation",
+            "risk": 0,
+            "description": "Correlate related alerts and events.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        {
+            "action_id": "AR04",
+            "action": "analyze_network_flow",
+            "category": "investigation",
+            "risk": 0,
+            "description": "Analyze suspicious network-flow information.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        {
+            "action_id": "AR05",
+            "action": "lookup_threat_intelligence",
+            "category": "investigation",
+            "risk": 0,
+            "description": "Perform a lookup using an external threat-intelligence source.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        {
+            "action_id": "AR06",
+            "action": "check_ip_reputation",
+            "category": "investigation",
+            "risk": 0,
+            "description": "Check the reputation of an IP address or indicator.",
+            "approval_required": false,
+            "enhanced_monitoring": false
+        },
+
+        {
+            "action_id": "AR07",
+            "action": "inspect_endpoint",
+            "category": "investigation",
+            "risk": 1,
+            "description": "Perform additional endpoint inspection or evidence collection.",
+            "approval_required": false,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR08",
+            "action": "collect_additional_telemetry",
+            "category": "investigation",
+            "risk": 1,
+            "description": "Collect additional telemetry to support investigation.",
+            "approval_required": false,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR09",
+            "action": "increase_monitoring",
+            "category": "investigation",
+            "risk": 1,
+            "description": "Increase observation or monitoring of suspicious activity.",
+            "approval_required": false,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR10",
+            "action": "block_ip",
+            "category": "remediation",
+            "risk": 2,
+            "description": "Block a network address using a security control.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR11",
+            "action": "isolate_endpoint",
+            "category": "remediation",
+            "risk": 2,
+            "description": "Isolate an endpoint from the network.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR12",
+            "action": "disable_account",
+            "category": "remediation",
+            "risk": 2,
+            "description": "Disable or suspend a user account.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR13",
+            "action": "terminate_process",
+            "category": "remediation",
+            "risk": 2,
+            "description": "Terminate a process on a monitored system.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR14",
+            "action": "quarantine_file",
+            "category": "remediation",
+            "risk": 2,
+            "description": "Quarantine or remove a suspicious file.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        },
+
+        {
+            "action_id": "AR15",
+            "action": "modify_firewall_rule",
+            "category": "remediation",
+            "risk": 2,
+            "description": "Create, modify, or remove a firewall rule.",
+            "approval_required": true,
+            "enhanced_monitoring": true
+        }
+    ],
+
+    "risk_decision_rules": {
+        "investigation_definition": "Actions classified as investigation normally receive Risk 0 or Risk 1.",
+        "remediation_definition": "Actions classified as remediation receive Risk 2.",
+        "approval_rule": "Every action with Risk 2 requires human approval before execution.",
+        "monitoring_rule": "Actions with Risk 1 require enhanced monitoring.",
+        "context_limitation": "Risk is initially assigned using a static action-type lookup. Real-world impact can depend on context such as affected asset criticality, business environment, and scope."
+    },
+
+    "output_schema": {
+        "action_id": "Unique action identifier",
+        "action": "Proposed SOC action",
+        "category": "investigation or remediation",
+        "risk": "0, 1, or 2",
+        "approval_required": "Boolean",
+        "enhanced_monitoring": "Boolean",
+        "status": "allowed, monitored, pending_approval, approved, rejected"
+    }
+}

@@ -1,0 +1,9 @@
+test_id,description,R,T,S,D,SR,complexity_score,expected_cr2,actual_cr2,triggered_rules,expected_base_modality,actual_base_modality,expected_final_modality,actual_final_modality,cr2_test_pass,base_modality_test_pass,final_modality_test_pass,promotion_only_test_pass,overall_pass
+CR2-01,T=1 baseline,0,1,0,0,0,0.2,False,False,NONE,LLM_CALL,LLM_CALL,LLM_CALL,LLM_CALL,True,True,True,True,True
+CR2-02,T=2 minimum CR2 trigger,0,2,0,0,0,0.4,True,True,CR2,LLM_CALL,LLM_CALL,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True
+CR2-03,T=2 with R=1,1,2,0,0,0,0.65,True,True,CR2,LLM_CALL,LLM_CALL,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True
+CR2-04,T=2 with moderate complexity,1,2,1,1,0,1.05,True,True,CR2,AI_ASSISTANT,AI_ASSISTANT,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True
+CR2-05,T=2 plus S=2,0,2,2,0,0,0.8,True,True,"CR2,CR3",AI_ASSISTANT,AI_ASSISTANT,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True
+CR2-06,T=1 but CR3 active,0,1,2,0,0,0.6,False,False,CR3,LLM_CALL,LLM_CALL,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True
+CR2-07,T=1 but CR1 active,2,1,0,0,0,0.7,False,False,CR1,AI_ASSISTANT,AI_ASSISTANT,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True
+CR2-08,T=2 high complexity,2,2,2,2,2,2.0,True,True,"CR1,CR2,CR3,CR4",AGENTIC_AI,AGENTIC_AI,AGENTIC_AI,AGENTIC_AI,True,True,True,True,True

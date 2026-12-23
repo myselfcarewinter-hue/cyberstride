@@ -1,0 +1,54 @@
+{
+    "evaluation_metadata": {
+        "total_incidents": 50,
+        "audit_records_available": 50,
+        "llm_assistant_threshold": 0.75,
+        "assistant_agentic_threshold": 1.5,
+        "boundary_margin": 0.1
+    },
+    "modality_distribution": {
+        "AGENTIC_AI": 31,
+        "AI_ASSISTANT": 14,
+        "LLM_CALL": 5
+    },
+    "complexity_statistics": {
+        "count": 50.0,
+        "mean": 1.103,
+        "std": 0.4926407392402538,
+        "min": 0.25,
+        "25%": 0.85,
+        "50%": 1.1,
+        "75%": 1.55,
+        "max": 1.8
+    },
+    "modality_consistency": {
+        "consistent_decisions": 50,
+        "inconsistent_decisions": 0,
+        "consistency_rate": 100.0
+    },
+    "capability_rule_analysis": {
+        "incidents_with_triggered_rules": 31,
+        "incidents_promoted_to_agentic_ai": 9,
+        "rule_usage": {
+            "CR1": 13,
+            "CR3": 22,
+            "CR4": 22
+        }
+    },
+    "boundary_analysis": {
+        "boundary_cases": 32,
+        "boundary_case_percentage": 64.0
+    },
+    "governance_validation": {
+        "total_actions": 283,
+        "high_risk_actions": 42,
+        "approval_violations": 0,
+        "evidence_review_violations": 0,
+        "approval_gate_passed": true,
+        "evidence_review_gate_passed": true
+    },
+    "input_trust_analysis": {
+        "injection_detected_incidents": 0,
+        "evidence_review_required_incidents": 0
+    }
+}

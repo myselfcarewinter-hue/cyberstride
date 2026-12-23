@@ -1,0 +1,65 @@
+{
+  "status": "SUPERSEDED - not used by any script. See modality_rules.json and complexity_scoring_rules.json.",
+  "version": "1.0",
+
+  "complexity_dimensions": {
+    "R": {
+      "weight": 0.25
+    },
+    "T": {
+      "weight": 0.20
+    },
+    "S": {
+      "weight": 0.15
+    },
+    "D": {
+      "weight": 0.20
+    },
+    "SR": {
+      "weight": 0.20
+    }
+  },
+
+  "complexity_formula": {
+    "formula": "C = 0.25R + 0.20T + 0.15S + 0.20D + 0.20SR",
+    "minimum": 0,
+    "maximum": 2
+  },
+
+  "base_modality_thresholds": {
+    "LLM_CALL": {
+      "minimum": 0,
+      "maximum": 0.74
+    },
+
+    "AI_ASSISTANT": {
+      "minimum": 0.75,
+      "maximum": 1.49
+    },
+
+    "AGENTIC_AI": {
+      "minimum": 1.50,
+      "maximum": 2.0
+    }
+  },
+
+  "capability_override_rules": [
+    {
+      "rule_id": "CR-01",
+      "condition": "T == 2 AND S == 2",
+      "minimum_modality": "AGENTIC_AI",
+      "reason": "Repeated multi-tool interaction combined with complex persistent state requires agent-level capability."
+    },
+
+    {
+      "rule_id": "CR-02",
+      "condition": "D == 2 AND SR == 2",
+      "minimum_modality": "AGENTIC_AI",
+      "reason": "Highly dynamic tasks requiring repeated reassessment and replanning should not be downgraded by the weighted score."
+    }
+  ],
+
+  "precedence_rule": {
+    "description": "Capability override rules establish a minimum modality. The weighted score cannot recommend a lower modality than an activated override."
+  }
+}

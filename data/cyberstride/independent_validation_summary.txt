@@ -1,0 +1,32 @@
+CYBERSTRIDE INDEPENDENT VALIDATION RESULTS
+============================================================
+Total incidents        : 50
+Exact agreement        : 41/50
+Agreement percentage   : 82.00%
+Cohen's kappa         : 0.7032
+
+Confusion Matrix
+------------------------------------------------------------
+                           CyberSTRIDE: LLM_CALL  CyberSTRIDE: AI_ASSISTANT  CyberSTRIDE: AGENTIC_AI
+Independent: LLM_CALL                          5                          0                        5
+Independent: AI_ASSISTANT                      0                         14                        4
+Independent: AGENTIC_AI                        0                          0                       22
+
+Classification Report
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+    LLM_CALL       1.00      0.50      0.67        10
+AI_ASSISTANT       1.00      0.78      0.88        18
+  AGENTIC_AI       0.71      1.00      0.83        22
+
+    accuracy                           0.82        50
+   macro avg       0.90      0.76      0.79        50
+weighted avg       0.87      0.82      0.81        50
+
+
+Per-Class Agreement
+------------------------------------------------------------
+LLM_CALL: 5/10 (50.00%)
+AI_ASSISTANT: 14/18 (77.78%)
+AGENTIC_AI: 22/22 (100.00%)

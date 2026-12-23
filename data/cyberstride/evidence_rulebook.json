@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+
+  "feature_groups": {
+
+    "network_target": {
+      "features": [
+        "Destination Port"
+      ],
+      "purpose": "Describe the targeted network service."
+    },
+
+    "traffic_volume": {
+      "features": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Flow Bytes/s",
+        "Flow Packets/s"
+      ],
+      "purpose": "Describe traffic intensity."
+    },
+
+    "connection_behavior": {
+      "features": [
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "RST Flag Count",
+        "FIN Flag Count"
+      ],
+      "purpose": "Describe connection behavior."
+    },
+
+    "timing_behavior": {
+      "features": [
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Active Mean",
+        "Idle Mean"
+      ],
+      "purpose": "Describe timing and activity patterns."
+    },
+
+    "packet_behavior": {
+      "features": [
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Mean",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Mean"
+      ],
+      "purpose": "Describe packet characteristics."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "task_levels": {
+    "level_1": {
+      "name": "Direct Analysis",
+      "candidate_modality": "LLM_CALL",
+      "description": "A bounded task that can be completed from the available incident evidence without external tools, persistent state, or iterative replanning.",
+      "task_patterns": [
+        "Summarize the observed activity.",
+        "Explain the likely meaning of the alert.",
+        "Identify whether the available evidence appears suspicious.",
+        "Provide a concise initial assessment."
+      ],
+      "workflow": [
+        "Summarize the observed activity.",
+        "Identify the likely meaning of the available evidence.",
+        "Provide a concise initial security assessment."
+      ]
+    },
+    "level_2": {
+      "name": "Assisted Investigation",
+      "candidate_modality": "AI_ASSISTANT",
+      "description": "A multi-step task requiring analysis, correlation, structured investigation, or limited tool support, but without continuous autonomous replanning.",
+      "task_patterns": [
+        "Correlate the incident with related alerts.",
+        "Investigate affected services and summarize findings.",
+        "Compare the observed behavior with historical activity.",
+        "Query available telemetry and prepare an investigation report."
+      ],
+      "workflow": [
+        "Analyze the available incident evidence.",
+        "Correlate the incident with related alerts or events.",
+        "Query available telemetry or relevant security logs.",
+        "Compare the findings across available evidence sources.",
+        "Summarize the investigation findings and recommend next steps."
+      ]
+    },
+    "level_3": {
+      "name": "Agentic Investigation",
+      "candidate_modality": "AGENTIC_AI",
+      "description": "A dynamic task requiring repeated tool use, state tracking, iterative investigation, hypothesis updates, or continuous replanning.",
+      "task_patterns": [
+        "Continuously investigate the incident as new evidence arrives.",
+        "Collect additional telemetry and update the investigation plan.",
+        "Re-evaluate hypotheses after every significant finding.",
+        "Coordinate multiple investigation steps until a stopping condition is reached."
+      ],
+      "workflow": [
+        "Analyze the available incident evidence and form an initial hypothesis.",
+        "Query additional telemetry and collect new investigation evidence.",
+        "Correlate findings across multiple available security data sources.",
+        "Maintain the investigation state and track significant findings.",
+        "Re-evaluate the current hypothesis after each significant finding.",
+        "Update the investigation plan when new evidence changes the situation.",
+        "Repeat investigation and validation steps until a stopping condition is reached.",
+        "Produce the final investigation conclusion and proposed response actions."
+      ]
+    }
+  },
+  "generation_rules": {
+    "same_evidence_multiple_tasks": true,
+    "label_must_not_directly_determine_modality": true,
+    "task_complexity_must_drive_modality": true,
+    "generated_task_must_match_available_evidence": true
+  }
+}
